@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 3: DOM Implementation</title>
+    <style>*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+#header{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px 0px;
+    background-color: rgb(59, 58, 58);
+    color: white ;
+    font-size: x-large;
+    font-family: sans-serif;
+}
+.boxes{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    padding: 17vh;  
+    color: black; 
+}
+#box1{
+    border: 2px solid black ;
+    padding: 37px;
+    font-family: cursive;
+}
+#box2{
+     border: 2px solid black;
+      padding: 37px;
+      font-family: cursive;
+}
+#box3{
+     border: 2px solid black;
+      padding: 37px;
+      font-family: cursive;
+}
+#box4{
+     border: 2px solid black;
+      padding: 37px;
+      font-family: cursive;
+}
+.name{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+#btn{
+    padding: 5px 17px;
+}
+#inp{
+    padding:5px;
+    border: 2px solid black;
+}</style>
+</head>
+<body>
+    <header id="header">Hello</header>
+    <main>
+        <div class="boxes">
+        <div id="box1">Red</div>
+        <div id="box2">Green</div>
+        <div id="box3">Blue</div>
+        <div id="box4">Yellow</div>
+        </div>
+        <div class="name">
+            <input id="inp" type="text" placeholder="Enter your name..." required    >
+         <button id="btn">Great</button>
+        </div>
+    </main>
+   <script>
+document.getElementById("btn").addEventListener("click",() => {
+      let username = document.getElementById("inp").value;
+      document.getElementById("header").innerText =  "Hello,"+username;
+  });
+
+document.getElementById("box1").addEventListener("click",function (){
+    document.getElementById("box1").style.backgroundColor = "red";
+})
+document.getElementById("box2").addEventListener("click",function (){
+    document.getElementById("box2").style.backgroundColor = "green";
+})
+document.getElementById("box3").addEventListener("click",function (){
+    document.getElementById("box3").style.backgroundColor = "blue";
+})
+document.getElementById("box4").addEventListener("click",function (){
+    document.getElementById("box4").style.backgroundColor = "yellow";
+})</script>
+</body>
+</html>
